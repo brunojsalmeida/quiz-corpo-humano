@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quiz do Corpo Humano</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="app">
+
+    <!-- Tela Inicial -->
+    <section id="start-screen" class="screen active">
+      <img src="menino.png" class="mascot" alt="Menino acenando" />
+      <h1>Quiz do Corpo Humano</h1>
+      <p>Vamos brincar de descobrir o nome das partes do corpo?<br>
+         Observe as imagens e clique na resposta correta!</p>
+      <button id="start-btn">COMEÇAR</button>
+    </section>
+
+    <!-- Tela do Quiz -->
+    <section id="quiz-screen" class="screen">
+      <img id="question-image" src="" alt="Imagem da pergunta" />
+      <h2 id="question-text"></h2>
+      <ul id="answers"></ul>
+    </section>
+
+    <!-- Modal de Feedback -->
+    <div id="feedback-modal" class="modal hidden">
+      <div class="modal-content">
+        <p id="feedback-text"></p>
+        <button id="next-btn">PRÓXIMA PERGUNTA</button>
+      </div>
+    </div>
+
+    <!-- Tela Final -->
+    <section id="end-screen" class="screen">
+      <img src="abertura-menino.png" class="mascot" alt="Menino feliz" />
+      <h2>Parabéns! 🎉</h2>
+      <p>Você concluiu o quiz do corpo humano!</p>
+      <button id="restart-btn" class="restart-btn">Jogar novamente</button>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
